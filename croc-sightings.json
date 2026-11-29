@@ -1,4 +1,140 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1567949,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.82036990675473,
+          -19.252613627282557
+        ]
+      },
+      "properties": {
+        "objectid": 1567949,
+        "globalid": "{A1D22886-0ABA-4E16-9B9F-336745BD1A07}",
+        "what_was_observed": "Crocodile",
+        "sighting": "Somebody else",
+        "sighttime": 1795942260000,
+        "species": "Estuarine",
+        "sightingid": "291126TSV5",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1795942597000,
+        "last_edited_date": 1795942864000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1568347,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.82024091406976,
+          -19.25244508818739
+        ]
+      },
+      "properties": {
+        "objectid": 1568347,
+        "globalid": "{AB761ED2-7399-49AE-AE19-45112F61C0DA}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1795936620000,
+        "species": "Estuarine",
+        "sightingid": "291126TSV4",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1795938540000,
+        "last_edited_date": 1795938806000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1567547,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.81879000013862,
+          -19.252920000418921
+        ]
+      },
+      "properties": {
+        "objectid": 1567547,
+        "globalid": "{4D798A4E-8FD5-4558-BA99-A524DEA86957}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1795935240000,
+        "species": "Estuarine",
+        "sightingid": "291126TSV1",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1795935531000,
+        "last_edited_date": 1795936798000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1567948,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.82050133477233,
+          -19.252340784017367
+        ]
+      },
+      "properties": {
+        "objectid": 1567948,
+        "globalid": "{1214DF47-B43B-4AA7-8C0F-5A13B88252BE}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1795934700000,
+        "species": "Estuarine",
+        "sightingid": "291126TSV3",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1795936620000,
+        "last_edited_date": 1795937165000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1567947,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.71578578480953,
+          -19.306820820235643
+        ]
+      },
+      "properties": {
+        "objectid": 1567947,
+        "globalid": "{747DA638-BC9E-4B63-A70B-DCAB8427B930}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1795917600000,
+        "species": "Unsure",
+        "sightingid": "291126TSV2",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1795936105000,
+        "last_edited_date": 1795937735000,
+        "closeddate": null
+      }
+    }
+  ]
 }
