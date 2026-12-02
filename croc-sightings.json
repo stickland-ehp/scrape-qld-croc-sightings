@@ -3,136 +3,82 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1570747,
+      "id": 1572347,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.73220799964579,
-          -16.830174000271349
+          145.73503461875586,
+          -16.870426198216887
         ]
       },
       "properties": {
-        "objectid": 1570747,
-        "globalid": "{1C8F82BC-6403-4B9D-A166-8833E73F96CE}",
+        "objectid": 1572347,
+        "globalid": "{9BD569F3-7CB3-4ED6-9AC4-8C73CCC31771}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796082300000,
+        "sighttime": 1796169120000,
         "species": "Estuarine",
-        "sightingid": "011226CNS1",
+        "sightingid": "021226CNS1",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
         "managementunit": "Cairns Operations",
         "lga": "Cairns Regional",
-        "created_date": 1796083467000,
-        "last_edited_date": 1796083692000,
+        "created_date": 1796173701000,
+        "last_edited_date": 1796174507000,
         "closeddate": null
       }
     },
     {
       "type": "Feature",
-      "id": 1570347,
+      "id": 1571547,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.72508500012285,
-          -20.473550999957233
+          146.41263724936866,
+          -19.0210186679301
         ]
       },
       "properties": {
-        "objectid": 1570347,
-        "globalid": "{4E679511-465E-4CFB-A2D8-34DB2CC5CAF4}",
-        "what_was_observed": "Crocodile",
-        "sighting": "Somebody else",
-        "sighttime": 1796032800000,
-        "species": "Estuarine",
-        "sightingid": "011226WTS1",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Mackay Operations",
-        "lga": "Whitsunday Regional",
-        "created_date": 1796081292000,
-        "last_edited_date": 1796081500000,
-        "closeddate": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1569547,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.98516999955714,
-          -21.008180000214249
-        ]
-      },
-      "properties": {
-        "objectid": 1569547,
-        "globalid": "{33307B0D-66C3-4F38-9981-874A32E74C42}",
+        "objectid": 1571547,
+        "globalid": "{B30CBA16-2E99-4C4C-8762-BBF22999404E}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796005020000,
+        "sighttime": 1796119500000,
         "species": "Estuarine",
-        "sightingid": "301126MKY1",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Mackay Operations",
-        "lga": "Mackay Regional",
-        "created_date": 1796005328000,
-        "last_edited_date": 1796076318000,
-        "closeddate": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1569947,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.82323999983294,
-          -19.249629999787931
-        ]
-      },
-      "properties": {
-        "objectid": 1569947,
-        "globalid": "{CDBB63FA-BD8A-45CC-9A86-D0DF4F8CAA50}",
-        "what_was_observed": "Crocodile",
-        "sighting": "Somebody else",
-        "sighttime": 1796005020000,
-        "species": "Unsure",
-        "sightingid": "301126TSV2",
+        "sightingid": "011226TSV1",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
         "managementunit": "Townsville Operations",
         "lga": "Townsville City",
-        "created_date": 1796005927000,
-        "last_edited_date": 1796008397000,
+        "created_date": 1796127923000,
+        "last_edited_date": 1796181913000,
         "closeddate": null
       }
     },
     {
       "type": "Feature",
-      "id": 1569147,
+      "id": 1571947,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.45540999975896,
-          -16.133370000137418
+          149.01776392425216,
+          -20.919602011932753
         ]
       },
       "properties": {
-        "objectid": 1569147,
-        "globalid": "{44D66C10-7D7E-4BA1-BC05-DF96C6F38D95}",
+        "objectid": 1571947,
+        "globalid": "{8DC27AFA-6CEC-4F03-B8E0-061F58776F2A}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796000100000,
+        "sighttime": 1796117400000,
         "species": "Unsure",
-        "sightingid": "301126DUG1",
+        "sightingid": "021226MKY1",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
-        "managementunit": "Cairns Operations",
-        "lga": "Douglas Shire",
-        "created_date": 1796000450000,
-        "last_edited_date": 1796000979000,
+        "managementunit": "Mackay Operations",
+        "lga": "Mackay Regional",
+        "created_date": 1796167044000,
+        "last_edited_date": 1796173793000,
         "closeddate": null
       }
     }
