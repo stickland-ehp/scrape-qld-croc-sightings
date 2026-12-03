@@ -3,82 +3,55 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1572347,
+      "id": 1573947,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.73503461875586,
-          -16.870426198216887
+          146.7052777777061,
+          -19.262805556006523
         ]
       },
       "properties": {
-        "objectid": 1572347,
-        "globalid": "{9BD569F3-7CB3-4ED6-9AC4-8C73CCC31771}",
+        "objectid": 1573947,
+        "globalid": "{9DB49408-FC14-4C2D-B785-1F957E5503EE}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796169120000,
+        "sighttime": 1796283900000,
         "species": "Estuarine",
-        "sightingid": "021226CNS1",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Cairns Operations",
-        "lga": "Cairns Regional",
-        "created_date": 1796173701000,
-        "last_edited_date": 1796174507000,
-        "closeddate": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1571547,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.41263724936866,
-          -19.0210186679301
-        ]
-      },
-      "properties": {
-        "objectid": 1571547,
-        "globalid": "{B30CBA16-2E99-4C4C-8762-BBF22999404E}",
-        "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1796119500000,
-        "species": "Estuarine",
-        "sightingid": "011226TSV1",
+        "sightingid": "031226TSV1",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
         "managementunit": "Townsville Operations",
         "lga": "Townsville City",
-        "created_date": 1796127923000,
-        "last_edited_date": 1796181913000,
+        "created_date": 1796286989000,
+        "last_edited_date": 1796287364000,
         "closeddate": null
       }
     },
     {
       "type": "Feature",
-      "id": 1571947,
+      "id": 1573547,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          149.01776392425216,
-          -20.919602011932753
+          141.84828540514786,
+          -12.664454873991572
         ]
       },
       "properties": {
-        "objectid": 1571947,
-        "globalid": "{8DC27AFA-6CEC-4F03-B8E0-061F58776F2A}",
+        "objectid": 1573547,
+        "globalid": "{166C57E3-C638-4C03-8A2A-BFEFF246AEE0}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796117400000,
-        "species": "Unsure",
-        "sightingid": "021226MKY1",
-        "publicstatus": "Under Investigation",
+        "sighttime": 1796249880000,
+        "species": "Estuarine",
+        "sightingid": "031226WPA1",
+        "publicstatus": "No Further Action",
         "publicinfo": "",
-        "managementunit": "Mackay Operations",
-        "lga": "Mackay Regional",
-        "created_date": 1796167044000,
-        "last_edited_date": 1796173793000,
+        "managementunit": "Remote Operations",
+        "lga": "Weipa Town",
+        "created_date": 1796250248000,
+        "last_edited_date": 1796254658000,
         "closeddate": null
       }
     }
