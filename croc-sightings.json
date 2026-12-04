@@ -3,55 +3,55 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1573947,
+      "id": 1575147,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.7052777777061,
-          -19.262805556006523
+          145.46243999957679,
+          -16.478039999957485
         ]
       },
       "properties": {
-        "objectid": 1573947,
-        "globalid": "{9DB49408-FC14-4C2D-B785-1F957E5503EE}",
+        "objectid": 1575147,
+        "globalid": "{DD470092-EE7E-46A3-937E-D6DF3CFAAFA3}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796283900000,
-        "species": "Estuarine",
-        "sightingid": "031226TSV1",
+        "sighttime": 1796346180000,
+        "species": "Unsure",
+        "sightingid": "041226DUG1",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
-        "managementunit": "Townsville Operations",
-        "lga": "Townsville City",
-        "created_date": 1796286989000,
-        "last_edited_date": 1796287364000,
+        "managementunit": "Cairns Operations",
+        "lga": "Douglas Shire",
+        "created_date": 1796346503000,
+        "last_edited_date": 1796353315000,
         "closeddate": null
       }
     },
     {
       "type": "Feature",
-      "id": 1573547,
+      "id": 1574747,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          141.84828540514786,
-          -12.664454873991572
+          145.44439503650983,
+          -14.669897574993998
         ]
       },
       "properties": {
-        "objectid": 1573547,
-        "globalid": "{166C57E3-C638-4C03-8A2A-BFEFF246AEE0}",
+        "objectid": 1574747,
+        "globalid": "{F86EEE8B-192E-4051-A605-AC25A7C44826}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796249880000,
+        "sighttime": 1796335140000,
         "species": "Estuarine",
-        "sightingid": "031226WPA1",
-        "publicstatus": "No Further Action",
+        "sightingid": "041226COO1",
+        "publicstatus": "Under Investigation",
         "publicinfo": "",
         "managementunit": "Remote Operations",
-        "lga": "Weipa Town",
-        "created_date": 1796250248000,
-        "last_edited_date": 1796254658000,
+        "lga": "Cook Shire",
+        "created_date": 1796335697000,
+        "last_edited_date": 1796352688000,
         "closeddate": null
       }
     }
