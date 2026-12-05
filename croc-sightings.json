@@ -3,55 +3,55 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1575147,
+      "id": 1576347,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.46243999957679,
-          -16.478039999957485
+          145.45249668963069,
+          -14.663428897197184
         ]
       },
       "properties": {
-        "objectid": 1575147,
-        "globalid": "{DD470092-EE7E-46A3-937E-D6DF3CFAAFA3}",
+        "objectid": 1576347,
+        "globalid": "{5C112C2D-DAF4-492F-B42F-B1F7A8955B71}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1796346180000,
+        "sighttime": 1796416200000,
         "species": "Unsure",
-        "sightingid": "041226DUG1",
+        "sightingid": "051226COO2",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
-        "managementunit": "Cairns Operations",
-        "lga": "Douglas Shire",
-        "created_date": 1796346503000,
-        "last_edited_date": 1796353315000,
+        "managementunit": "Remote Operations",
+        "lga": "Cook Shire",
+        "created_date": 1796428884000,
+        "last_edited_date": 1796429736000,
         "closeddate": null
       }
     },
     {
       "type": "Feature",
-      "id": 1574747,
+      "id": 1575947,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.44439503650983,
-          -14.669897574993998
+          145.446811159671,
+          -14.668386376053069
         ]
       },
       "properties": {
-        "objectid": 1574747,
-        "globalid": "{F86EEE8B-192E-4051-A605-AC25A7C44826}",
+        "objectid": 1575947,
+        "globalid": "{7F14C270-23DE-4D0A-AE13-67C5507D2E36}",
         "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1796335140000,
-        "species": "Estuarine",
-        "sightingid": "041226COO1",
+        "sighting": "Somebody else",
+        "sighttime": 1796416200000,
+        "species": "Unsure",
+        "sightingid": "051226COO1",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
         "managementunit": "Remote Operations",
         "lga": "Cook Shire",
-        "created_date": 1796335697000,
-        "last_edited_date": 1796352688000,
+        "created_date": 1796428540000,
+        "last_edited_date": 1796429555000,
         "closeddate": null
       }
     }
