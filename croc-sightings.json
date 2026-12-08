@@ -1,4 +1,86 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1580747,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.67184999987307,
+          -16.752600000086474
+        ]
+      },
+      "properties": {
+        "objectid": 1580747,
+        "globalid": "{2449CEA7-BC98-4D8C-9A4F-008DA989C2BB}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1796723100000,
+        "species": "Unsure",
+        "sightingid": "081226CNS1",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Cairns Operations",
+        "lga": "Cairns Regional",
+        "created_date": 1796723510000,
+        "last_edited_date": 1796769004000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1579948,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          149.17671561702318,
+          -21.032687593747514
+        ]
+      },
+      "properties": {
+        "objectid": 1579948,
+        "globalid": "{FF8EBB68-2839-4BE6-B7FC-A3E166A318DD}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1796706120000,
+        "species": "",
+        "sightingid": "081226MKY2",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Mackay Operations",
+        "lga": "Mackay Regional",
+        "created_date": 1796706469000,
+        "last_edited_date": 1796767531000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1580347,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.98516999955714,
+          -21.008180000214249
+        ]
+      },
+      "properties": {
+        "objectid": 1580347,
+        "globalid": "{81778F62-E52D-4BAC-A365-F09E30D717FC}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1796704320000,
+        "species": "Freshwater",
+        "sightingid": "081226MKY1",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Mackay Operations",
+        "lga": "Mackay Regional",
+        "created_date": 1796704567000,
+        "last_edited_date": 1796767537000,
+        "closeddate": null
+      }
+    }
+  ]
 }
