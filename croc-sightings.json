@@ -3,28 +3,28 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1583147,
+      "id": 1583547,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.55966999966819,
-          -16.383710000013956
+          146.73468391832603,
+          -19.372864786334606
         ]
       },
       "properties": {
-        "objectid": 1583147,
-        "globalid": "{852B03FC-6336-43D8-B497-8C530426F574}",
-        "what_was_observed": "Tracks",
+        "objectid": 1583547,
+        "globalid": "{BA3982BE-7E8C-4394-84FC-ECA8EEF5A9C6}",
+        "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1797102900000,
-        "species": "Estuarine",
-        "sightingid": "131226DUG1",
-        "publicstatus": "Under Investigation",
+        "sighttime": 1797147420000,
+        "species": "Freshwater",
+        "sightingid": "131226TSV1",
+        "publicstatus": "No Further Action",
         "publicinfo": "",
-        "managementunit": "Cairns Operations",
-        "lga": "Douglas Shire",
-        "created_date": 1797108547000,
-        "last_edited_date": 1797108927000,
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1797147662000,
+        "last_edited_date": 1797215357000,
         "closeddate": null
       }
     }
