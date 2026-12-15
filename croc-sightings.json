@@ -1,32 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "id": 1583547,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.73468391832603,
-          -19.372864786334606
-        ]
-      },
-      "properties": {
-        "objectid": 1583547,
-        "globalid": "{BA3982BE-7E8C-4394-84FC-ECA8EEF5A9C6}",
-        "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1797147420000,
-        "species": "Freshwater",
-        "sightingid": "131226TSV1",
-        "publicstatus": "No Further Action",
-        "publicinfo": "",
-        "managementunit": "Townsville Operations",
-        "lga": "Townsville City",
-        "created_date": 1797147662000,
-        "last_edited_date": 1797215357000,
-        "closeddate": null
-      }
-    }
-  ]
+  "features": []
 }
