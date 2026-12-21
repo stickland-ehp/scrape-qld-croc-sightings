@@ -1,4 +1,59 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1589147,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.71295989165901,
+          -20.266148287857281
+        ]
+      },
+      "properties": {
+        "objectid": 1589147,
+        "globalid": "{4B4CA39F-E7A2-4F94-AAA5-D1B530813544}",
+        "what_was_observed": "Crocodile",
+        "sighting": "Somebody else",
+        "sighttime": 1797830580000,
+        "species": "",
+        "sightingid": "211226WTS1",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Mackay Operations",
+        "lga": "Whitsunday Regional",
+        "created_date": 1797830727000,
+        "last_edited_date": 1797832376000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1588347,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.14350683486077,
+          -18.65881241839616
+        ]
+      },
+      "properties": {
+        "objectid": 1588347,
+        "globalid": "{35447759-1B67-49EA-BA11-B08858163726}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1797809400000,
+        "species": "Estuarine",
+        "sightingid": "211226HCN1",
+        "publicstatus": "No Further Action",
+        "publicinfo": "",
+        "managementunit": "Townsville Operations",
+        "lga": "Hinchinbrook Shire",
+        "created_date": 1797816543000,
+        "last_edited_date": 1797831162000,
+        "closeddate": 1797831158000
+      }
+    }
+  ]
 }
