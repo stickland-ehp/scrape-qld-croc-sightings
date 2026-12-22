@@ -3,56 +3,56 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1589147,
+      "id": 1589947,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          148.71295989165901,
-          -20.266148287857281
+          146.71551000022063,
+          -19.306960000215117
         ]
       },
       "properties": {
-        "objectid": 1589147,
-        "globalid": "{4B4CA39F-E7A2-4F94-AAA5-D1B530813544}",
+        "objectid": 1589947,
+        "globalid": "{4675D3BD-56BF-462A-A311-5BAABAAB6910}",
         "what_was_observed": "Crocodile",
-        "sighting": "Somebody else",
-        "sighttime": 1797830580000,
-        "species": "",
-        "sightingid": "211226WTS1",
+        "sighting": "I did",
+        "sighttime": 1797909540000,
+        "species": "Unsure",
+        "sightingid": "221226TSV1",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
-        "managementunit": "Mackay Operations",
-        "lga": "Whitsunday Regional",
-        "created_date": 1797830727000,
-        "last_edited_date": 1797832376000,
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1797909821000,
+        "last_edited_date": 1797910001000,
         "closeddate": null
       }
     },
     {
       "type": "Feature",
-      "id": 1588347,
+      "id": 1589547,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.14350683486077,
-          -18.65881241839616
+          145.75136399995452,
+          -17.142038999882828
         ]
       },
       "properties": {
-        "objectid": 1588347,
-        "globalid": "{35447759-1B67-49EA-BA11-B08858163726}",
+        "objectid": 1589547,
+        "globalid": "{92D17987-2F56-46C3-9EAC-E9B63BB3F989}",
         "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1797809400000,
+        "sighting": "Somebody else",
+        "sighttime": 1797889800000,
         "species": "Estuarine",
-        "sightingid": "211226HCN1",
-        "publicstatus": "No Further Action",
+        "sightingid": "221226CNS1",
+        "publicstatus": "Under Investigation",
         "publicinfo": "",
-        "managementunit": "Townsville Operations",
-        "lga": "Hinchinbrook Shire",
-        "created_date": 1797816543000,
-        "last_edited_date": 1797831162000,
-        "closeddate": 1797831158000
+        "managementunit": "Cairns Operations",
+        "lga": "Cairns Regional",
+        "created_date": 1797899133000,
+        "last_edited_date": 1797902806000,
+        "closeddate": null
       }
     }
   ]
