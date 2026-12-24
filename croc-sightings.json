@@ -3,136 +3,109 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1591947,
+      "id": 1593547,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.4464003313455,
-          -14.666886190489684
+          145.71736999968522,
+          -16.851759999647651
         ]
       },
       "properties": {
-        "objectid": 1591947,
-        "globalid": "{6AD418B8-BE41-4023-A970-982EA029DB7C}",
+        "objectid": 1593547,
+        "globalid": "{4D516BFD-95F3-4EFB-A644-6E305C5B5D44}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1798011780000,
-        "species": "Estuarine",
-        "sightingid": "231226COO5",
+        "sighttime": 1798109580000,
+        "species": "Unsure",
+        "sightingid": "241226CNS2",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
-        "managementunit": "Remote Operations",
-        "lga": "Cook Shire",
-        "created_date": 1798019760000,
-        "last_edited_date": 1798022492000,
+        "managementunit": "Cairns Operations",
+        "lga": "Cairns Regional",
+        "created_date": 1798110064000,
+        "last_edited_date": 1798110266000,
         "closeddate": null
       }
     },
     {
       "type": "Feature",
-      "id": 1591549,
+      "id": 1592348,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          145.44515000043751,
-          -14.667489999868684
+          146.80727000044348,
+          -19.24151000031728
         ]
       },
       "properties": {
-        "objectid": 1591549,
-        "globalid": "{E9820E72-19F6-4C6C-9546-A8F0A6F0A3EC}",
+        "objectid": 1592348,
+        "globalid": "{DCF63F59-1ECA-49CA-A997-0E43855CA853}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1797998880000,
+        "sighttime": 1798083780000,
         "species": "Estuarine",
-        "sightingid": "231226COO4",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Remote Operations",
-        "lga": "Cook Shire",
-        "created_date": 1797999195000,
-        "last_edited_date": 1798001039000,
-        "closeddate": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1591547,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.46217000013837,
-          -14.668779999947917
-        ]
-      },
-      "properties": {
-        "objectid": 1591547,
-        "globalid": "{15B7B3D3-7080-4C56-86F7-F4021D9325CB}",
-        "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1797997380000,
-        "species": "Estuarine",
-        "sightingid": "231226COO2",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Remote Operations",
-        "lga": "Cook Shire",
-        "created_date": 1797998339000,
-        "last_edited_date": 1798000233000,
-        "closeddate": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1591147,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          145.4515636329013,
-          -14.665219359658234
-        ]
-      },
-      "properties": {
-        "objectid": 1591147,
-        "globalid": "{813DF071-E10E-41A1-8C8C-E7C7627BF3F1}",
-        "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1797987780000,
-        "species": "Estuarine",
-        "sightingid": "231226COO1",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Remote Operations",
-        "lga": "Cook Shire",
-        "created_date": 1797995621000,
-        "last_edited_date": 1798000088000,
-        "closeddate": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1590747,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          146.77904999981635,
-          -19.309090000279248
-        ]
-      },
-      "properties": {
-        "objectid": 1590747,
-        "globalid": "{A5A9AB92-5974-4EC3-8B2D-4DD48523B1F4}",
-        "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1797975360000,
-        "species": "Freshwater",
-        "sightingid": "231226TSV1",
+        "sightingid": "241226TSV2",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
         "managementunit": "Townsville Operations",
         "lga": "Townsville City",
-        "created_date": 1797975956000,
-        "last_edited_date": 1797997204000,
+        "created_date": 1798086751000,
+        "last_edited_date": 1798087051000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1593147,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.8047020853555,
+          -19.237893001132786
+        ]
+      },
+      "properties": {
+        "objectid": 1593147,
+        "globalid": "{8A710A10-BA5A-4B8A-815C-F88D17B74910}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1798081980000,
+        "species": "",
+        "sightingid": "241226TSV1",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Townsville Operations",
+        "lga": "Townsville City",
+        "created_date": 1798082090000,
+        "last_edited_date": 1798082415000,
+        "closeddate": null
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1592747,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.44737761662793,
+          -14.665827026989874
+        ]
+      },
+      "properties": {
+        "objectid": 1592747,
+        "globalid": "{EE4A49B7-0038-465C-AE7E-35DE255301DF}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1798076280000,
+        "species": "",
+        "sightingid": "241226COO1",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Remote Operations",
+        "lga": "Cook Shire",
+        "created_date": 1798076454000,
+        "last_edited_date": 1798083419000,
         "closeddate": null
       }
     }
