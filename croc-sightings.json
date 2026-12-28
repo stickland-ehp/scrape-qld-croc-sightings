@@ -3,55 +3,28 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1597947,
+      "id": 1600347,
       "geometry": {
         "type": "Point",
         "coordinates": [
-          146.59766355296765,
-          -19.170181174971379
+          148.98516999955714,
+          -21.008180000214249
         ]
       },
       "properties": {
-        "objectid": 1597947,
-        "globalid": "{1EBB457D-4A68-4975-8909-C02A60361E7E}",
+        "objectid": 1600347,
+        "globalid": "{3E1835C5-0F1E-4276-9871-32192F2D3AD9}",
         "what_was_observed": "Crocodile",
         "sighting": "I did",
-        "sighttime": 1798341240000,
+        "sighttime": 1798420320000,
         "species": "Estuarine",
-        "sightingid": "271226TSV1",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Townsville Operations",
-        "lga": "Townsville City",
-        "created_date": 1798341996000,
-        "last_edited_date": 1798342221000,
-        "closeddate": null
-      }
-    },
-    {
-      "type": "Feature",
-      "id": 1598347,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.75118031442312,
-          -20.248048902087088
-        ]
-      },
-      "properties": {
-        "objectid": 1598347,
-        "globalid": "{240FD521-37D0-4138-92C7-134A2EAC9C14}",
-        "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1798336200000,
-        "species": "Estuarine",
-        "sightingid": "271226WTS1",
+        "sightingid": "281226MKY2",
         "publicstatus": "Under Investigation",
         "publicinfo": "",
         "managementunit": "Mackay Operations",
-        "lga": "Whitsunday Regional",
-        "created_date": 1798363430000,
-        "last_edited_date": 1798363708000,
+        "lga": "Mackay Regional",
+        "created_date": 1798420540000,
+        "last_edited_date": 1798431786000,
         "closeddate": null
       }
     }
