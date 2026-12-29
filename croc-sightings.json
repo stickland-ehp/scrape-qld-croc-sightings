@@ -1,32 +1,4 @@
 {
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "id": 1600347,
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          148.98516999955714,
-          -21.008180000214249
-        ]
-      },
-      "properties": {
-        "objectid": 1600347,
-        "globalid": "{3E1835C5-0F1E-4276-9871-32192F2D3AD9}",
-        "what_was_observed": "Crocodile",
-        "sighting": "I did",
-        "sighttime": 1798420320000,
-        "species": "Estuarine",
-        "sightingid": "281226MKY2",
-        "publicstatus": "Under Investigation",
-        "publicinfo": "",
-        "managementunit": "Mackay Operations",
-        "lga": "Mackay Regional",
-        "created_date": 1798420540000,
-        "last_edited_date": 1798431786000,
-        "closeddate": null
-      }
-    }
-  ]
+  "features": []
 }
