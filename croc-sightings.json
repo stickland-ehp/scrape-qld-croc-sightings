@@ -1,4 +1,32 @@
 {
   "type": "FeatureCollection",
-  "features": []
+  "features": [
+    {
+      "type": "Feature",
+      "id": 1602348,
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          150.79622999959253,
+          -23.219419999741412
+        ]
+      },
+      "properties": {
+        "objectid": 1602348,
+        "globalid": "{B8E2DCA2-5277-4C8E-9DB9-4BFC6ABFEE91}",
+        "what_was_observed": "Crocodile",
+        "sighting": "I did",
+        "sighttime": 1798603020000,
+        "species": "Estuarine",
+        "sightingid": "301226LVG1",
+        "publicstatus": "Under Investigation",
+        "publicinfo": "",
+        "managementunit": "Capricornia Operations",
+        "lga": "Livingstone Shire",
+        "created_date": 1798607153000,
+        "last_edited_date": 1798620343000,
+        "closeddate": null
+      }
+    }
+  ]
 }
